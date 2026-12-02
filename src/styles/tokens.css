@@ -1,10 +1,10 @@
 /* src/styles/tokens.css */
 :root {
   /* ── Background Scale (Midnight Emerald) ── */
-  --color-bg-base: #040B09;         /* Midnight emerald — primary background */
-  --color-bg-elevated: #081410;     /* Elevated surfaces — cards, headers */
-  --color-bg-surface: #0D1F18;      /* Interactive surfaces, hover inputs */
-  --color-bg-overlay: #132B22;      /* Modals, menus, dropdown overlays */
+  --color-bg-base: #071510;         /* Deep emerald — primary background */
+  --color-bg-elevated: #0C2119;     /* Elevated surfaces — cards, headers */
+  --color-bg-surface: #122D23;      /* Interactive surfaces, hover inputs */
+  --color-bg-overlay: #18392D;      /* Modals, menus, dropdown overlays */
 
   /* ── Accent: Neon Emerald (#00E599) + Dual Teal ── */
   --color-accent: #00E599;          /* Primary emerald accent */

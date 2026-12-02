@@ -340,7 +340,7 @@ export const DynamicBackground: React.FC = () => {
   return (
     <div
       aria-hidden="true"
-      className="fixed inset-0 pointer-events-none overflow-hidden z-0 select-none bg-[#040B09]"
+      className="fixed inset-0 pointer-events-none overflow-hidden z-0 select-none bg-[#071510]"
     >
       {/* ══════════════════════════════════════════════════════════════
           LAYER 1: FAR AURORA & NEBULA CLUSTERS (Parallax Velocity: 0.12x)
@@ -350,21 +350,21 @@ export const DynamicBackground: React.FC = () => {
         className="absolute inset-0 w-full h-[140%] pointer-events-none"
         style={{ willChange: 'transform' }}
       >
-        {/* Nebula Cluster 1: Top-Left Neon Emerald & Deep Teal (behind Hero & Overview) */}
+        {/* Nebula Cluster 1: Top-Left Neon Emerald & Bright Mint (behind Hero & Overview) */}
         <div
-          className="absolute -top-[5%] -left-[10%] w-[750px] sm:w-[950px] h-[750px] sm:h-[950px] rounded-full bg-gradient-to-br from-[#00E599]/28 via-[#0D9488]/32 to-transparent blur-[120px] opacity-85 animate-pulse duration-[7000ms]"
+          className="absolute -top-[5%] -left-[10%] w-[750px] sm:w-[950px] h-[750px] sm:h-[950px] rounded-full bg-gradient-to-br from-[#00E599]/38 via-[#10B981]/38 to-transparent blur-[120px] opacity-95 animate-pulse duration-[7000ms]"
           style={{ willChange: 'transform, opacity' }}
         />
 
         {/* Nebula Cluster 2: Center-Right Dual Teal & Emerald (behind Skills & Projects) */}
         <div
-          className="absolute top-[35%] -right-[12%] w-[850px] sm:w-[1050px] h-[850px] sm:h-[1050px] rounded-full bg-gradient-to-bl from-[#06B6D4]/28 via-[#10B981]/25 to-transparent blur-[140px] opacity-85"
+          className="absolute top-[35%] -right-[12%] w-[850px] sm:w-[1050px] h-[850px] sm:h-[1050px] rounded-full bg-gradient-to-bl from-[#06B6D4]/38 via-[#00E599]/32 to-transparent blur-[140px] opacity-95"
           style={{ willChange: 'transform' }}
         />
 
-        {/* Nebula Cluster 3: Bottom-Left Deep Jade & Teal (behind Contact & Reach Out) */}
+        {/* Nebula Cluster 3: Bottom-Left Luminous Emerald & Teal (behind Contact & Reach Out) */}
         <div
-          className="absolute bottom-[5%] -left-[12%] w-[800px] sm:w-[1000px] h-[800px] sm:h-[1000px] rounded-full bg-gradient-to-tr from-[#059669]/32 via-[#064E3B]/45 to-transparent blur-[130px] opacity-90"
+          className="absolute bottom-[5%] -left-[12%] w-[800px] sm:w-[1000px] h-[800px] sm:h-[1000px] rounded-full bg-gradient-to-tr from-[#10B981]/42 via-[#0D9488]/35 to-transparent blur-[130px] opacity-95"
           style={{ willChange: 'transform' }}
         />
       </div>
@@ -372,7 +372,7 @@ export const DynamicBackground: React.FC = () => {
       {/* Interactive Cursor-Tracking Ambient Spotlight Glow (Luminance Boosted) */}
       <div
         ref={glowOrbRef}
-        className="absolute top-0 left-0 w-[700px] h-[700px] rounded-full bg-accent/[0.14] blur-[130px] opacity-90 pointer-events-none transition-opacity duration-500"
+        className="absolute top-0 left-0 w-[700px] h-[700px] rounded-full bg-accent/[0.18] blur-[130px] opacity-95 pointer-events-none transition-opacity duration-500"
         style={{ willChange: 'transform' }}
       />
 
@@ -411,7 +411,7 @@ export const DynamicBackground: React.FC = () => {
         className="absolute inset-0"
         style={{
           background:
-            'radial-gradient(ellipse 90% 70% at 50% 30%, transparent 55%, rgba(4, 11, 9, 0.35) 80%, rgba(4, 11, 9, 0.75) 100%)',
+            'radial-gradient(ellipse 90% 70% at 50% 30%, transparent 60%, rgba(7, 21, 16, 0.22) 82%, rgba(7, 21, 16, 0.55) 100%)',
         }}
       />
     </div>
