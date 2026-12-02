@@ -38,10 +38,10 @@ export const HeroScene: React.FC<HeroSceneProps> = ({ pointerTarget }) => {
           pointerEvents: 'none',
         }}
       >
-        {/* Balanced Cyan & Deep Space Lighting */}
+        {/* Balanced Emerald & Deep Teal Lighting */}
         <ambientLight intensity={0.5} />
-        <pointLight position={[3, 4, 3]} color="#00D4FF" intensity={2.8} distance={12} />
-        <pointLight position={[-3, -3, -2]} color="#0066FF" intensity={1.8} distance={10} />
+        <pointLight position={[3, 4, 3]} color="#00E599" intensity={2.8} distance={12} />
+        <pointLight position={[-3, -3, -2]} color="#0D9488" intensity={1.8} distance={10} />
 
         {/* 3D Interactive WebGL Organic Melt Materialization Portrait */}
         <ParticlePortrait pointerTarget={pointerTarget} imageSrc="/images/fajar-suit-portrait.png" />

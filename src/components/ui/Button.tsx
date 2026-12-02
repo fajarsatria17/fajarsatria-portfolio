@@ -28,7 +28,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
 
     const variants: Record<ButtonVariant, string> = {
       primary:
-        'bg-accent text-[#0A0E1A] font-semibold hover:bg-accent-dim shadow-glow-sm hover:shadow-glow-md',
+        'bg-accent text-[#040B09] font-semibold hover:bg-accent-dim shadow-glow-sm hover:shadow-glow-md',
       secondary:
         'bg-bg-surface text-text-primary hover:bg-bg-overlay border border-border hover:border-accent/40',
       outline:

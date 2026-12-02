@@ -196,7 +196,7 @@ export const DynamicBackground: React.FC = () => {
 
           ctx.beginPath();
           ctx.arc(a.x, a.y, a.baseRadius * 1.2, 0, Math.PI * 2);
-          ctx.fillStyle = 'rgba(0, 212, 255, 0.6)';
+          ctx.fillStyle = 'rgba(0, 229, 153, 0.6)';
           ctx.fill();
 
           for (let j = i + 1; j < nodes.length; j++) {
@@ -212,7 +212,7 @@ export const DynamicBackground: React.FC = () => {
               ctx.beginPath();
               ctx.moveTo(a.x, a.y);
               ctx.lineTo(b.x, b.y);
-              ctx.strokeStyle = `rgba(0, 212, 255, ${alpha})`;
+              ctx.strokeStyle = `rgba(0, 229, 153, ${alpha})`;
               ctx.lineWidth = 0.9;
               ctx.stroke();
             }
@@ -268,12 +268,12 @@ export const DynamicBackground: React.FC = () => {
         ctx.beginPath();
         ctx.arc(node.x, node.y, currentRadius, 0, Math.PI * 2);
         if (node.hueType === 'cyan') {
-          ctx.fillStyle = `rgba(0, 212, 255, ${0.7 * pulse})`;
-          ctx.shadowColor = '#00D4FF';
+          ctx.fillStyle = `rgba(0, 229, 153, ${0.7 * pulse})`;
+          ctx.shadowColor = '#00E599';
           ctx.shadowBlur = 12;
         } else {
-          ctx.fillStyle = `rgba(147, 197, 253, ${0.6 * pulse})`;
-          ctx.shadowColor = '#93c5fd';
+          ctx.fillStyle = `rgba(45, 212, 191, ${0.6 * pulse})`;
+          ctx.shadowColor = '#2dd4bf';
           ctx.shadowBlur = 10;
         }
         ctx.fill();
@@ -294,7 +294,7 @@ export const DynamicBackground: React.FC = () => {
             ctx.beginPath();
             ctx.moveTo(node.x, node.y);
             ctx.lineTo(other.x, other.y);
-            ctx.strokeStyle = `rgba(0, 212, 255, ${alpha})`;
+            ctx.strokeStyle = `rgba(0, 229, 153, ${alpha})`;
             ctx.lineWidth = factor * 1.3 + 0.4;
             ctx.shadowBlur = 0;
             ctx.stroke();
@@ -320,8 +320,8 @@ export const DynamicBackground: React.FC = () => {
 
         ctx.beginPath();
         ctx.arc(ember.x, ember.y, ember.radius, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(0, 212, 255, ${Math.max(0.05, alphaPulse)})`;
-        ctx.shadowColor = '#00D4FF';
+        ctx.fillStyle = `rgba(45, 212, 191, ${Math.max(0.05, alphaPulse)})`;
+        ctx.shadowColor = '#00E599';
         ctx.shadowBlur = 16;
         ctx.fill();
       }
@@ -340,7 +340,7 @@ export const DynamicBackground: React.FC = () => {
   return (
     <div
       aria-hidden="true"
-      className="fixed inset-0 pointer-events-none overflow-hidden z-0 select-none bg-[#080C16]"
+      className="fixed inset-0 pointer-events-none overflow-hidden z-0 select-none bg-[#040B09]"
     >
       {/* ══════════════════════════════════════════════════════════════
           LAYER 1: FAR AURORA & NEBULA CLUSTERS (Parallax Velocity: 0.12x)
@@ -350,21 +350,21 @@ export const DynamicBackground: React.FC = () => {
         className="absolute inset-0 w-full h-[140%] pointer-events-none"
         style={{ willChange: 'transform' }}
       >
-        {/* Nebula Cluster 1: Top-Left Cyan Neon & Cosmic Teal (behind Hero & Overview) */}
+        {/* Nebula Cluster 1: Top-Left Neon Emerald & Deep Teal (behind Hero & Overview) */}
         <div
-          className="absolute -top-[5%] -left-[10%] w-[750px] sm:w-[950px] h-[750px] sm:h-[950px] rounded-full bg-gradient-to-br from-[#00D4FF]/30 via-[#0080B0]/35 to-transparent blur-[120px] opacity-85 animate-pulse duration-[7000ms]"
+          className="absolute -top-[5%] -left-[10%] w-[750px] sm:w-[950px] h-[750px] sm:h-[950px] rounded-full bg-gradient-to-br from-[#00E599]/28 via-[#0D9488]/32 to-transparent blur-[120px] opacity-85 animate-pulse duration-[7000ms]"
           style={{ willChange: 'transform, opacity' }}
         />
 
-        {/* Nebula Cluster 2: Center-Right Electric Royal Blue (behind Skills & Projects) */}
+        {/* Nebula Cluster 2: Center-Right Dual Teal & Emerald (behind Skills & Projects) */}
         <div
-          className="absolute top-[35%] -right-[12%] w-[850px] sm:w-[1050px] h-[850px] sm:h-[1050px] rounded-full bg-gradient-to-bl from-[#1E40AF]/45 via-[#00D4FF]/25 to-transparent blur-[140px] opacity-85"
+          className="absolute top-[35%] -right-[12%] w-[850px] sm:w-[1050px] h-[850px] sm:h-[1050px] rounded-full bg-gradient-to-bl from-[#06B6D4]/28 via-[#10B981]/25 to-transparent blur-[140px] opacity-85"
           style={{ willChange: 'transform' }}
         />
 
-        {/* Nebula Cluster 3: Bottom-Left Deep Sky & Indigo (behind Contact & Reach Out) */}
+        {/* Nebula Cluster 3: Bottom-Left Deep Jade & Teal (behind Contact & Reach Out) */}
         <div
-          className="absolute bottom-[5%] -left-[12%] w-[800px] sm:w-[1000px] h-[800px] sm:h-[1000px] rounded-full bg-gradient-to-tr from-[#0284c7]/35 via-[#0f172a]/50 to-transparent blur-[130px] opacity-90"
+          className="absolute bottom-[5%] -left-[12%] w-[800px] sm:w-[1000px] h-[800px] sm:h-[1000px] rounded-full bg-gradient-to-tr from-[#059669]/32 via-[#064E3B]/45 to-transparent blur-[130px] opacity-90"
           style={{ willChange: 'transform' }}
         />
       </div>
@@ -381,7 +381,7 @@ export const DynamicBackground: React.FC = () => {
         className="absolute inset-0 opacity-[0.055]"
         style={{
           backgroundImage:
-            'linear-gradient(to right, #00D4FF 1px, transparent 1px), linear-gradient(to bottom, #00D4FF 1px, transparent 1px)',
+            'linear-gradient(to right, #00E599 1px, transparent 1px), linear-gradient(to bottom, #00E599 1px, transparent 1px)',
           backgroundSize: '56px 56px',
         }}
       />
@@ -411,7 +411,7 @@ export const DynamicBackground: React.FC = () => {
         className="absolute inset-0"
         style={{
           background:
-            'radial-gradient(ellipse 90% 70% at 50% 30%, transparent 55%, rgba(8, 12, 22, 0.35) 80%, rgba(8, 12, 22, 0.75) 100%)',
+            'radial-gradient(ellipse 90% 70% at 50% 30%, transparent 55%, rgba(4, 11, 9, 0.35) 80%, rgba(4, 11, 9, 0.75) 100%)',
         }}
       />
     </div>

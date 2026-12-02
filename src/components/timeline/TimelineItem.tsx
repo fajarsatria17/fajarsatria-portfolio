@@ -33,7 +33,7 @@ export const TimelineItem: React.FC<TimelineItemProps> = ({
           className={cn(
             'w-3.5 h-3.5 rounded-full border-2 transition-all duration-300',
             isCurrent
-              ? 'border-accent bg-accent/30 shadow-[0_0_12px_rgba(0,212,255,0.7)]'
+              ? 'border-accent bg-accent/30 shadow-[0_0_12px_rgba(0,229,153,0.7)]'
               : 'border-border bg-bg-surface group-hover:border-accent/60 group-hover:bg-accent/10'
           )}
         />

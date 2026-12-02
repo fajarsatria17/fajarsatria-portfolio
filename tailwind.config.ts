@@ -49,9 +49,9 @@ export default {
         mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
       },
       boxShadow: {
-        'glow-sm': '0 0 10px rgba(0, 212, 255, 0.25)',
-        'glow-md': '0 0 20px rgba(0, 212, 255, 0.35), 0 0 40px rgba(0, 212, 255, 0.1)',
-        'glow-lg': '0 0 35px rgba(0, 212, 255, 0.45), 0 0 70px rgba(0, 212, 255, 0.15)',
+        'glow-sm': '0 0 10px rgba(0, 229, 153, 0.25)',
+        'glow-md': '0 0 20px rgba(0, 229, 153, 0.35), 0 0 40px rgba(0, 229, 153, 0.1)',
+        'glow-lg': '0 0 35px rgba(0, 229, 153, 0.45), 0 0 70px rgba(0, 229, 153, 0.15)',
         card: '0 4px 24px rgba(0, 0, 0, 0.4)',
       },
       animation: {

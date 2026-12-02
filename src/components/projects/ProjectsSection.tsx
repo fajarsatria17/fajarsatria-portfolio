@@ -160,7 +160,7 @@ export const ProjectsSection: React.FC = () => {
         <div className="hidden lg:block mt-8 w-full h-1 rounded-full bg-bg-surface/80 overflow-hidden border border-border/40">
           <div
             ref={progressRef}
-            className="h-full w-full bg-gradient-to-r from-accent via-sky-400 to-blue-500 origin-left scale-x-0"
+            className="h-full w-full bg-gradient-to-r from-accent via-emerald-400 to-teal-500 origin-left scale-x-0"
           />
         </div>
       )}

@@ -67,7 +67,7 @@ const BiometricShader = {
       if (diff < 0.0) discard;
 
       vec3 finalColor = texColor.rgb;
-      vec3 cyanGlow = vec3(0.0, 0.83, 1.0); // Electric Cyan #00D4FF
+      vec3 cyanGlow = vec3(0.0, 0.90, 0.60); // Neon Emerald #00E599
 
       // 1. Edge burn / melt glow during initial intro transition
       float edgeWidth = 0.07;
@@ -214,8 +214,8 @@ export const ParticlePortrait: React.FC<ParticlePortraitProps> = ({
         </mesh>
       )}
 
-      {/* Subtle Cyan Holographic Ambient Lighting behind the portrait */}
-      <pointLight position={[0, 0.5, 0.8]} color="#00D4FF" intensity={0.6} distance={6} />
+      {/* Subtle Emerald Holographic Ambient Lighting behind the portrait */}
+      <pointLight position={[0, 0.5, 0.8]} color="#00E599" intensity={0.6} distance={6} />
     </group>
   );
 };
