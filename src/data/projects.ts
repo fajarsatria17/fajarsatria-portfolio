@@ -294,28 +294,28 @@ export const projects: Project[] = [
         url: '/images/projects/face-recognition-dashboard.png',
         fallbackUrl: '/images/projects/face-rec-preview.svg',
         title: {
-          en: 'Real-Time Biometric Monitoring Console',
-          id: 'Konsol Pemantauan Biometrik Real-Time',
+          en: 'Student Attendance Data & CSV Export Console',
+          id: 'Data Absensi Mahasiswa & Ekspor CSV',
         },
         caption: {
-          en: 'Live video stream ingestion with instant bounding box overlay, recognition confidence score, and timestamp verification.',
-          id: 'Pemrosesan stream video langsung dengan overlay bounding box instan, skor keyakinan pengenalan, dan verifikasi waktu.',
+          en: 'Attendance log table with course, meeting, date, and student ID filtering, attendance status badges, and one-click CSV export.',
+          id: 'Tabel riwayat absensi mahasiswa dengan filter mata kuliah, pertemuan, tanggal, NIM, status kehadiran, serta fitur ekspor CSV.',
         },
-        isAuthentic: false,
+        isAuthentic: true,
       },
       {
         id: 'face-spoof',
         url: '/images/projects/anti-spoofing-result.png',
         fallbackUrl: '/images/projects/face-rec-preview.svg',
         title: {
-          en: 'Anti-Spoofing Liveness Verification Layer',
-          id: 'Lapisan Verifikasi Liveness Anti-Spoofing',
+          en: 'Anti-Spoofing Liveness Verification (REAL vs FAKE)',
+          id: 'Verifikasi Liveness Anti-Spoofing (REAL vs FAKE)',
         },
         caption: {
-          en: 'Discrimination pipeline detecting photo printouts, digital screen replays, and artificial face artifacts.',
-          id: 'Pipeline diskriminasi yang mendeteksi cetakan foto, tayangan ulang layar digital, dan artefak wajah tiruan.',
+          en: 'Real-time camera verification distinguishing live human faces (REAL) from digital screen replay attacks (FAKE).',
+          id: 'Verifikasi kamera real-time yang membedakan wajah asli (REAL) dari serangan pemalsuan layar ponsel (FAKE).',
         },
-        isAuthentic: false,
+        isAuthentic: true,
       },
     ],
     details: {
