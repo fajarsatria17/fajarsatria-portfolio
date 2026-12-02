@@ -506,28 +506,28 @@ export const projects: Project[] = [
         url: '/images/projects/rri-dashboard.png',
         fallbackUrl: '/images/projects/rri-preview.svg',
         title: {
-          en: 'RRI Asset & Inventory Dashboard',
-          id: 'Dasbor Aset & Inventaris RRI',
+          en: 'Broadcast Studio & Room Management',
+          id: 'Manajemen Ruangan & Studio Siaran',
         },
         caption: {
-          en: 'Centralized overview of institutional broadcast equipment, station asset counts, and active condition logs.',
-          id: 'Ikhtisar terpusat dari peralatan siaran institusi, jumlah aset stasiun, dan log kondisi aktif.',
+          en: 'Master room directory managing studio locations, transmitter units, OBVan links, and editing suites with CRUD and export actions.',
+          id: 'Direktori master ruangan yang mengelola lokasi studio, pemancar utama, OBVan Link, dan ruang editing lengkap dengan CRUD dan ekspor data.',
         },
-        isAuthentic: false,
+        isAuthentic: true,
       },
       {
         id: 'rri-inv',
         url: '/images/projects/rri-inventory.png',
         fallbackUrl: '/images/projects/rri-preview.svg',
         title: {
-          en: 'Item Cataloging & Asset Registry',
-          id: 'Katalogisasi Barang & Registri Aset',
+          en: 'Broadcast Equipment & Asset Registry',
+          id: 'Data Barang & Registri Aset Siaran',
         },
         caption: {
-          en: 'Structured table indexing station hardware with search queries, categorical filters, and exportable reports.',
-          id: 'Tabel terstruktur yang mengindeks perangkat keras stasiun dengan kueri pencarian, filter kategori, dan laporan yang dapat diekspor.',
+          en: 'Structured inventory table tracking broadcast hardware, brand, model type, acquisition source, year, and exportable reports.',
+          id: 'Tabel inventaris terstruktur yang mencatat perangkat siaran, merek, tipe, jumlah aset, asal perolehan, tahun, serta ekspor laporan.',
         },
-        isAuthentic: false,
+        isAuthentic: true,
       },
     ],
     details: {
