@@ -661,4 +661,186 @@ export const projects: Project[] = [
     published: true,
     sortOrder: 3,
   },
+  {
+    id: 'proj-oreste',
+    slug: 'oreste-decision-support-system',
+    title: 'ORESTE – Decision Support System',
+    category: 'web',
+    role: {
+      en: 'Full-Stack Developer',
+      id: 'Full-Stack Developer',
+    },
+    summary: {
+      en: 'Web-based Multi-Criteria Decision Support System implementing the ORESTE method to evaluate, score, and rank student candidates objectively.',
+      id: 'Sistem Pendukung Keputusan (SPK) berbasis web menggunakan metode ORESTE untuk menilai, menghitung matriks keputusan, dan meranking kandidat mahasiswa secara objektif.',
+    },
+    description: {
+      en: 'Designed and developed a web-based Decision Support System (DSS) implementing the ORESTE (Organisation, Rangement Et Synthèse De Données Relationnelles) multi-criteria ranking method. The application manages master criteria, sub-criteria weights, student alternatives, assessment scoring, automated decision matrix X calculations, final preference scores, and printable ranking reports.',
+      id: 'Merancang dan mengembangkan aplikasi Sistem Pendukung Keputusan (SPK) berbasis web yang mengimplementasikan metode perankingan multi-kriteria ORESTE (Organisation, Rangement Et Synthèse De Données Relationnelles). Aplikasi ini mengelola master kriteria, sub-kriteria, data alternatif mahasiswa, input penilaian, perhitungan otomatis Matrik Keputusan X, nilai preferensi akhir, serta pencetakan laporan hasil perankingan.',
+    },
+    technologies: ['PHP', 'MySQL', 'Bootstrap', 'JavaScript', 'ORESTE Method'],
+    thumbnailUrl: '/images/projects/oreste-hasil-akhir.png',
+    authenticScreenshotUrl: '/images/projects/oreste-hasil-akhir.png',
+    fallbackIllustrationUrl: '/images/projects/rri-preview.svg',
+    isAuthenticScreenshot: true,
+    expectedScreenshots: [
+      'oreste-hasil-akhir.png',
+      'oreste-perhitungan.png',
+      'oreste-penilaian.png',
+    ],
+    galleryScreenshots: [
+      {
+        id: 'oreste-result',
+        url: '/images/projects/oreste-hasil-akhir.png',
+        fallbackUrl: '/images/projects/rri-preview.svg',
+        title: {
+          en: 'Final ORESTE Ranking & Preference Score',
+          id: 'Data Hasil Akhir & Perankingan ORESTE',
+        },
+        caption: {
+          en: 'Final ranking table displaying student IDs, names, departments, calculated preference scores, rankings, and one-click report printing.',
+          id: 'Tabel hasil akhir perankingan yang menampilkan NIS, nama mahasiswa, jurusan, nilai preferensi hasil perhitungan ORESTE, peringkat, dan tombol cetak data.',
+        },
+        isAuthentic: true,
+      },
+      {
+        id: 'oreste-calc',
+        url: '/images/projects/oreste-perhitungan.png',
+        fallbackUrl: '/images/projects/rri-preview.svg',
+        title: {
+          en: 'ORESTE Decision Matrix & Step-by-Step Calculation',
+          id: 'Perhitungan Metode ORESTE & Matrik Keputusan X',
+        },
+        caption: {
+          en: 'Automated computation console presenting Decision Matrix X across criteria C1–C4 and progressive ORESTE ranking steps.',
+          id: 'Konsol perhitungan otomatis yang menampilkan Matrik Keputusan X untuk kriteria C1–C4 serta tahapan perankingan metode ORESTE.',
+        },
+        isAuthentic: true,
+      },
+      {
+        id: 'oreste-assess',
+        url: '/images/projects/oreste-penilaian.png',
+        fallbackUrl: '/images/projects/rri-preview.svg',
+        title: {
+          en: 'Multi-Criteria Student Assessment Form',
+          id: 'Input & Edit Penilaian Multi-Kriteria',
+        },
+        caption: {
+          en: 'Interactive assessment modal evaluating Student Achievement, GPA, Timely Graduation, and Student Activity sub-criteria.',
+          id: 'Modal penilaian interaktif untuk mengevaluasi sub-kriteria Prestasi Mahasiswa, IPK, Kelulusan Tepat Waktu, dan Keaktifan Mahasiswa.',
+        },
+        isAuthentic: true,
+      },
+    ],
+    details: {
+      overview: {
+        en: 'A web-based Decision Support System built to automate multi-criteria evaluation and ranking using the ORESTE method, combining subjective criteria ordering with objective alternative scoring.',
+        id: 'Sistem Pendukung Keputusan berbasis web yang dibangun untuk mengotomatiskan evaluasi dan perankingan multi-kriteria menggunakan metode ORESTE, menggabungkan bobot kriteria subjektif dan penilaian alternatif objektif.',
+      },
+      problemStatement: {
+        en: 'Manual multi-criteria ranking using spreadsheets is prone to calculation errors, inconsistent weighting, and lacks a structured workflow for managing criteria, sub-criteria, and candidate assessments.',
+        id: 'Perankingan multi-kriteria secara manual menggunakan spreadsheet rentan terhadap kesalahan hitung, ketidakkonsistenan bobot, serta tidak memiliki alur terstruktur untuk mengelola kriteria, sub-kriteria, dan penilaian kandidat.',
+      },
+      objectives: [
+        {
+          en: 'Digitize multi-criteria decision evaluation using the ORESTE method with transparent step-by-step matrices.',
+          id: 'Mendigitalisasi evaluasi keputusan multi-kriteria menggunakan metode ORESTE dengan matriks perhitungan yang transparan.',
+        },
+        {
+          en: 'Provide structured management for criteria, sub-criteria weights, student alternatives, and printable ranking reports.',
+          id: 'Menyediakan pengelolaan terstruktur untuk kriteria, bobot sub-kriteria, data alternatif mahasiswa, dan laporan peringkat siap cetak.',
+        },
+      ],
+      roleAndContributions: [
+        {
+          en: 'Designed the relational MySQL database schema for criteria, sub-criteria, alternatives, and assessment scores.',
+          id: 'Merancang skema basis data relasional MySQL untuk kriteria, sub-kriteria, alternatif, dan skor penilaian.',
+        },
+        {
+          en: 'Implemented the ORESTE computation engine (Decision Matrix X, ranking transformation, and preference scores) in PHP.',
+          id: 'Mengimplementasikan mesin perhitungan metode ORESTE (Matrik Keputusan X, transformasi peringkat, dan nilai preferensi) menggunakan PHP.',
+        },
+      ],
+      keyModules: [
+        {
+          title: {
+            en: 'Criteria & Sub-Criteria Master Management',
+            id: 'Manajemen Master Kriteria & Sub-Kriteria',
+          },
+          description: {
+            en: 'Configurable criteria (C1–C4) and weighted sub-criteria scales for flexible evaluation modeling.',
+            id: 'Pengelolaan kriteria (C1–C4) dan skala bobot sub-kriteria yang fleksibel untuk pemodelan evaluasi.',
+          },
+        },
+        {
+          title: {
+            en: 'Alternative Assessment Console',
+            id: 'Konsol Penilaian Alternatif',
+          },
+          description: {
+            en: 'Structured scoring interface for evaluating each student alternative across all defined sub-criteria.',
+            id: 'Antarmuka penilaian terstruktur untuk mengevaluasi setiap alternatif mahasiswa pada seluruh sub-kriteria.',
+          },
+        },
+        {
+          title: {
+            en: 'Automated ORESTE Computation Engine',
+            id: 'Mesin Perhitungan Otomatis Metode ORESTE',
+          },
+          description: {
+            en: 'Generates Decision Matrix X, Besson rank transformations, distance scores, and final preference rankings.',
+            id: 'Menghasilkan Matrik Keputusan X, transformasi peringkat Besson, nilai jarak, hingga skor preferensi akhir secara otomatis.',
+          },
+        },
+        {
+          title: {
+            en: 'Printable Final Ranking Reports',
+            id: 'Laporan Hasil Akhir Siap Cetak',
+          },
+          description: {
+            en: 'Clean summary table with preference scores, rankings, and one-click print export.',
+            id: 'Tabel ringkasan hasil akhir lengkap dengan nilai preferensi, peringkat, dan fitur cetak data instan.',
+          },
+        },
+      ],
+      technicalHighlights: [
+        {
+          en: 'Exact algorithmic implementation of the ORESTE multi-criteria decision-making pipeline in PHP.',
+          id: 'Implementasi algoritmik alur pengambilan keputusan multi-kriteria metode ORESTE secara akurat di PHP.',
+        },
+        {
+          en: 'Normalized MySQL schema linking alternatives, criteria, sub-criteria, and assessment scores.',
+          id: 'Skema MySQL ternormalisasi yang menghubungkan data alternatif, kriteria, sub-kriteria, dan skor penilaian.',
+        },
+        {
+          en: 'Role-based admin dashboard with DataTables search, pagination, and print-ready reporting.',
+          id: 'Dasbor admin berbasis peran dengan fitur pencarian DataTables, paginasi, dan laporan siap cetak.',
+        },
+      ],
+      challengesAndSolutions: [
+        {
+          challenge: {
+            en: 'Handling tie-breaking values accurately during Besson rank calculation in Decision Matrix X.',
+            id: 'Menangani nilai kembar secara akurat saat perhitungan peringkat Besson pada Matrik Keputusan X.',
+          },
+          solution: {
+            en: 'Implemented deterministic average-rank aggregation in the ORESTE calculation engine so preference scores remain mathematically consistent.',
+            id: 'Menerapkan agregasi peringkat rata-rata yang deterministik pada mesin perhitungan ORESTE agar skor preferensi tetap konsisten secara matematis.',
+          },
+        },
+      ],
+      outcomes: [
+        {
+          en: 'Automated end-to-end student ranking from raw sub-criteria assessments to final preference scores.',
+          id: 'Mengotomatiskan proses perankingan mahasiswa dari penilaian sub-kriteria hingga nilai preferensi akhir.',
+        },
+        {
+          en: 'Eliminated manual spreadsheet calculation errors and accelerated decision reporting.',
+          id: 'Menghilangkan kesalahan perhitungan manual di spreadsheet dan mempercepat pelaporan keputusan.',
+        },
+      ],
+    },
+    published: true,
+    sortOrder: 4,
+  },
 ];
