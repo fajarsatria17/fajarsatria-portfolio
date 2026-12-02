@@ -140,6 +140,7 @@ export const DynamicBackground: React.FC = () => {
     window.addEventListener('resize', handleResize, { passive: true });
 
     let lastTime = performance.now();
+    let prevScrollY = scrollState.current.currentY;
 
     const render = (time: number) => {
       if (!isVisible) {
@@ -155,6 +156,8 @@ export const DynamicBackground: React.FC = () => {
       scrollState.current.currentY +=
         (scrollState.current.targetY - scrollState.current.currentY) * 0.1;
       const sY = scrollState.current.currentY;
+      const scrollDelta = sY - prevScrollY;
+      prevScrollY = sY;
 
       // Mouse smooth lerp
       mousePos.current.x += (mousePos.current.targetX - mousePos.current.x) * 0.06;
@@ -163,21 +166,22 @@ export const DynamicBackground: React.FC = () => {
       const tiltX = (mousePos.current.x / width - 0.5) * 30;
       const tiltY = (mousePos.current.y / height - 0.5) * 30;
 
-      // ── Apply Layered Parallax Transforms ──
+      // ── Apply Bounded Layered Parallax Transforms ──
       if (!prefersReduced) {
-        // Far Layer: 0.12x scroll velocity + subtle mouse tilt
+        // Far Layer: bounded 0%..32% vertical drift across full page height so nebula never leaves viewport
         if (farLayerRef.current) {
-          farLayerRef.current.style.transform = `translate3d(${tiltX * 0.3}px, ${-sY * 0.12 + tiltY * 0.3}px, 0)`;
+          const maxScroll = Math.max(
+            document.documentElement.scrollHeight - window.innerHeight,
+            1
+          );
+          const scrollProgress = Math.min(Math.max(sY / maxScroll, 0), 1);
+          const farOffsetY = -scrollProgress * (height * 0.32);
+          farLayerRef.current.style.transform = `translate3d(${tiltX * 0.3}px, ${farOffsetY + tiltY * 0.3}px, 0)`;
         }
 
-        // Mid Layer: 0.38x scroll velocity + moderate mouse tilt
+        // Mid Layer canvas stays full-viewport; parallax is applied per-particle with seamless wrap
         if (midLayerRef.current) {
-          midLayerRef.current.style.transform = `translate3d(${tiltX * 0.6}px, ${-sY * 0.38 + tiltY * 0.6}px, 0)`;
-        }
-
-        // Near Layer: 0.72x scroll velocity + higher tilt
-        if (nearLayerRef.current) {
-          nearLayerRef.current.style.transform = `translate3d(${tiltX * 1.1}px, ${-sY * 0.72 + tiltY * 1.1}px, 0)`;
+          midLayerRef.current.style.transform = `translate3d(${tiltX * 0.45}px, ${tiltY * 0.45}px, 0)`;
         }
       }
 
@@ -227,9 +231,9 @@ export const DynamicBackground: React.FC = () => {
         if (!node) continue;
 
         node.x += node.vx * dt;
-        node.y += node.vy * dt;
+        node.y += node.vy * dt - scrollDelta * 0.38;
 
-        // Bounce boundaries
+        // Bounce X boundaries, wrap Y seamlessly so particles stay visible at every scroll depth
         if (node.x < 0) {
           node.x = 0;
           node.vx = Math.abs(node.vx);
@@ -239,11 +243,9 @@ export const DynamicBackground: React.FC = () => {
         }
 
         if (node.y < 0) {
-          node.y = 0;
-          node.vy = Math.abs(node.vy);
+          node.y = ((node.y % height) + height) % height;
         } else if (node.y > height) {
-          node.y = height;
-          node.vy = -Math.abs(node.vy);
+          node.y = node.y % height;
         }
 
         // Mouse magnetic deflection
@@ -307,12 +309,15 @@ export const DynamicBackground: React.FC = () => {
         const ember = embers[k];
         if (!ember) continue;
 
-        ember.y += ember.vy * dt;
+        ember.y += ember.vy * dt - scrollDelta * 0.72;
         ember.pulse += 0.02;
 
-        // Wrap around vertically
+        // Wrap around vertically in both scroll directions
         if (ember.y < -20) {
-          ember.y = height + 20;
+          ember.y = height + 20 - ((-ember.y - 20) % (height + 40));
+          ember.x = Math.random() * width;
+        } else if (ember.y > height + 20) {
+          ember.y = -20 + ((ember.y - (height + 20)) % (height + 40));
           ember.x = Math.random() * width;
         }
 
@@ -391,7 +396,7 @@ export const DynamicBackground: React.FC = () => {
       ══════════════════════════════════════════════════════════════ */}
       <div
         ref={midLayerRef}
-        className="absolute inset-0 w-full h-[130%] pointer-events-none"
+        className="absolute inset-0 w-full h-full pointer-events-none"
         style={{ willChange: 'transform' }}
       >
         <canvas ref={canvasRef} className="absolute inset-0 w-full h-full block" />
